@@ -64,10 +64,26 @@ One IAM group has been created to organize users and manage permissions.
 Amazon EC2 is an AWS service that provides virtual servers (computers) in the cloud.
 Instead of buying a physical computer/server, you can create an EC2 instance in AWS and use it to.
 
-## EC2 Instance Status Checks
+## EC2 Instance Status Intalizing :
 When you launch an EC2 instance, AWS automatically performs status checks to make sure the instance and its underlying infrastructure are working properly.
 
 ## <img width="1600" height="732" alt="Screenshot 2026-08-24 204655" src="https://github.com/user-attachments/assets/0e1fe5be-8914-4f68-a6b0-c4895776fe38" />
+
+# HERE, EC2 Instance status passed :
+## <img width="1588" height="277" alt="Screenshot 2026-08-24 204709" src="https://github.com/user-attachments/assets/e1dc7623-1c79-441e-b283-ba1a6a2b7412" />
+
+## I have successfully connected to our EC2 instance, and it is running Amazon Linux 2023.
+## <img width="1857" height="460" alt="Screenshot 2026-08-24 205420" src="https://github.com/user-attachments/assets/90092652-b337-4ede-8ed2-4bbd86641856" />
+
+## EC2 instance is actively running.
+## <img width="1917" height="916" alt="Screenshot 2026-08-24 210127" src="https://github.com/user-attachments/assets/0472340a-1ee0-4eef-8371-d29f14148864" />
+
+# Successfully launched my first EC2 server and obtained its Public IPs address:
+## <img width="1917" height="1078" alt="Screenshot 2026-08-24 212652" src="https://github.com/user-attachments/assets/d81b91e0-a351-4149-b095-649473eee6dd" />
+
+
+
+
 
 
 
